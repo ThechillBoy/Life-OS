@@ -2,6 +2,8 @@
 
 A buildless, local-first productivity app. HTML, CSS and vanilla JavaScript ES modules; no backend, runtime dependencies, accounts, analytics or external APIs.
 
+#Give a Star 😌 Please
+
 ![LifeOS dashboard in dark mode](screenshots/dashboard-dark.png)
 
 ## Run locally
